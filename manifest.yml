@@ -33,9 +33,11 @@ permissions:
     - delete:page:confluence
     - read:label:confluence
     - write:label:confluence
+    - read:confluence-space.summary
     - read:confluence-content.all
     - write:confluence-content
     - write:confluence-props
+    - search:confluence
     - storage:app
 
 app:
