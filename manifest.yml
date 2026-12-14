@@ -1,0 +1,46 @@
+modules:
+  confluence:globalPage:
+    - key: spacesweep-global-page
+      resource: sweep-ui
+      render: native
+      resolver:
+        function: ui-resolver
+      title: SpaceSweep — Bulk Content Manager
+      route: spacesweep
+
+  confluence:spacePage:
+    - key: spacesweep-space-page
+      resource: sweep-ui
+      render: native
+      resolver:
+        function: ui-resolver
+      title: SpaceSweep Bulk Actions
+      route: spacesweep-space
+
+  function:
+    - key: ui-resolver
+      handler: index.uiHandler
+
+resources:
+  - key: sweep-ui
+    path: src/frontend/sweepApp.jsx
+
+permissions:
+  scopes:
+    - read:space:confluence
+    - read:page:confluence
+    - write:page:confluence
+    - delete:page:confluence
+    - read:label:confluence
+    - write:label:confluence
+    - read:confluence-content.all
+    - write:confluence-content
+    - write:confluence-props
+    - storage:app
+
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/911a7ac4-1916-4dae-a6d7-12f990397c8e

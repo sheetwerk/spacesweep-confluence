@@ -1,0 +1,16 @@
+{
+  "name": "spacesweep-confluence",
+  "version": "1.0.0",
+  "description": "SpaceSweep: Native Runs-on-Atlassian Forge app for bulk Confluence page operations — bulk label editing, stale page detection, bulk archive, bulk move, dry-run preview, and immutable audit trail.",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@forge/api": "^8.6.0",
+    "@forge/bridge": "^7.5.0",
+    "@forge/kvs": "^2.1.4",
+    "@forge/react": "^12.6.1",
+    "@forge/resolver": "^2.0.2",
+    "react": "^18.3.1"
+  }
+}
