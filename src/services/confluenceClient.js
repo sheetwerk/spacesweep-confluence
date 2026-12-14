@@ -2,7 +2,7 @@ const api = require('@forge/api');
 const { route } = api;
 
 async function reqConfluence(pathRoute, options = {}) {
-  const res = await api.asUser().requestConfluence(pathRoute, {
+  const res = await api.asApp().requestConfluence(pathRoute, {
     headers: {
       Accept: 'application/json',
       ...(options.body ? { 'Content-Type': 'application/json' } : {}),

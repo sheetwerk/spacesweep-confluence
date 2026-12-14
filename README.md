@@ -12,4 +12,4 @@ Built as a modern, zero-egress Forge replacement for legacy Atlassian Connect bu
   - Safe Bulk Archive (reversible via Confluence native archive API)
   - Bulk Move under Target Parent Page (with automatic self-move guard)
   - Bulk Move to Trash (gated by explicit destructive confirmation)
-- **User-Permission Safe & Zero External Servers**: Calls Confluence REST APIs strictly as the signed-in user (`asUser()`) and stores only lightweight audit logs inside Atlassian `@forge/kvs` (`Runs on Atlassian` eligible).
+- **Zero-Friction & Zero External Servers**: Runs natively on Atlassian Forge (`asApp()` authorized at installation, zero OAuth popups) and stores only lightweight audit logs inside Atlassian `@forge/kvs` (`Runs on Atlassian` eligible).
